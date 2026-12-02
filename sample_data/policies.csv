@@ -1,0 +1,16 @@
+Role,MaxHours,RequireMFA,RequireJustification,RequireTicket,RequireApproval
+Application Administrator,PT8H,true,true,false,false
+Authentication Administrator,PT8H,true,true,false,false
+Billing Administrator,PT8H,true,true,false,false
+Conditional Access Administrator,PT4H,true,true,false,true
+Exchange Administrator,PT8H,false,true,false,false
+Global Administrator,PT8H,true,true,false,false
+Global Reader,PT8H,true,true,false,false
+Helpdesk Administrator,PT8H,true,true,false,false
+Intune Administrator,PT8H,true,true,false,false
+Privileged Role Administrator,PT4H,true,true,false,true
+Security Administrator,PT24H,true,true,false,false
+SharePoint Administrator,PT8H,true,true,false,false
+Teams Administrator,PT8H,true,true,false,false
+User Administrator,PT8H,true,true,false,false
+Privileged Authentication Administrator,PT8H,true,true,false,false

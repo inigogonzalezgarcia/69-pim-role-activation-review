@@ -1,0 +1,356 @@
+Time,Principal,Role,Hours,Justification,Ticket
+2026-09-04 07:43:00,ana.ruiz@woodgrove.example,Exchange Administrator,8,INC-41428 transport rule change for the compliance team,INC-41428
+2026-09-04 08:41:00,elena.prieto@woodgrove.example,Privileged Role Administrator,8,INC-44088 mailbox permissions for the finance team,INC-44088
+2026-09-04 09:44:00,marcos.ibanez@woodgrove.example,Global Reader,1,INC-41477 app registration secret rotation,INC-41477
+2026-09-04 13:53:00,marcos.ibanez@woodgrove.example,Security Administrator,8,INC-45236 mailbox permissions for the finance team,INC-45236
+2026-09-04 14:14:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-45549 add licences for the Lisbon office,INC-45549
+2026-09-04 16:22:00,ana.ruiz@woodgrove.example,Exchange Administrator,1,INC-44105 reset MFA for a new starter,INC-44105
+2026-09-05 09:06:00,marta.sanchez@woodgrove.example,Helpdesk Administrator,8,INC-41706 SharePoint site for the new fund,INC-41706
+2026-09-05 15:38:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-42364 update Conditional Access exclusion for the audit,INC-42364
+2026-09-06 10:24:00,sara.lozano@woodgrove.example,Global Reader,4,INC-45303 quarterly access review follow-up,INC-45303
+2026-09-06 11:42:00,carmen.vazquez@woodgrove.example,User Administrator,8,INC-46165 mailbox permissions for the finance team,INC-46165
+2026-09-06 19:29:00,adrian.serrano@woodgrove.example,Teams Administrator,4,admin,
+2026-09-07 07:10:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-48154 update Conditional Access exclusion for the audit,INC-48154
+2026-09-07 08:43:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-46609 SharePoint site for the new fund,INC-46609
+2026-09-07 13:04:00,marta.sanchez@woodgrove.example,Authentication Administrator,4,INC-41015 SharePoint site for the new fund,INC-41015
+2026-09-07 13:25:00,risk.team@woodgrove.example,Global Reader,8,INC-43474 transport rule change for the compliance team,INC-43474
+2026-09-07 14:03:00,ines.gil@woodgrove.example,Authentication Administrator,1,INC-48565 Intune policy change approved in CAB,INC-48565
+2026-09-08 16:58:00,j.whitfield_northbridge-consulting.example#EXT#,Application Administrator,4,INC-42107 Teams room account setup,INC-42107
+2026-09-08 17:54:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-47156 Teams room account setup,INC-47156
+2026-09-09 12:32:00,marcos.ibanez@woodgrove.example,Conditional Access Administrator,2,INC-48545 SharePoint site for the new fund,INC-48545
+2026-09-09 13:29:00,ivan.medina@woodgrove.example,Security Administrator,4,INC-45959 SharePoint site for the new fund,INC-45959
+2026-09-09 16:42:00,ana.ruiz@woodgrove.example,Exchange Administrator,1,INC-44150 mailbox permissions for the finance team,INC-44150
+2026-09-09 18:03:00,auditor.ext@woodgrove.example,Global Reader,8,x,
+2026-09-10 07:44:00,j.whitfield_northbridge-consulting.example#EXT#,Application Administrator,2,INC-42531 mailbox permissions for the finance team,INC-42531
+2026-09-10 12:36:00,ines.suarez@woodgrove.example,Intune Administrator,1,INC-46069 reset MFA for a new starter,INC-46069
+2026-09-10 15:38:00,alba.gil@woodgrove.example,Security Administrator,1,INC-44470 mailbox permissions for the finance team,INC-44470
+2026-09-10 17:59:00,auditor.ext@woodgrove.example,Global Reader,2,INC-49590 transport rule change for the compliance team,INC-49590
+2026-09-11 08:19:00,javier.ortega@woodgrove.example,Global Administrator,4,INC-45463 Intune policy change approved in CAB,INC-45463
+2026-09-11 14:51:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-44204 add licences for the Lisbon office,INC-44204
+2026-09-11 17:30:00,marta.sanchez@woodgrove.example,Helpdesk Administrator,2,INC-45238 Teams room account setup,INC-45238
+2026-09-11 19:25:00,ana.ruiz@woodgrove.example,Authentication Administrator,2,INC-47534 unlock and reset password for a trader,INC-47534
+2026-09-12 14:22:00,marcos.ibanez@woodgrove.example,Security Administrator,2,INC-49273 add licences for the Lisbon office,INC-49273
+2026-09-13 07:21:00,sara.lozano@woodgrove.example,Global Reader,1,INC-41378 transport rule change for the compliance team,INC-41378
+2026-09-13 09:35:00,marcos.ibanez@woodgrove.example,Security Administrator,8,INC-45409 mailbox permissions for the finance team,INC-45409
+2026-09-13 11:36:00,elena.prieto@woodgrove.example,Privileged Role Administrator,2,fix,
+2026-09-13 13:56:00,javier.ortega@woodgrove.example,Global Administrator,4,INC-45295 app registration secret rotation,INC-45295
+2026-09-13 16:12:00,marta.sanchez@woodgrove.example,User Administrator,2,INC-41960 mailbox permissions for the finance team,INC-41960
+2026-09-13 19:36:00,clara.ortiz@woodgrove.example,Intune Administrator,2,INC-41176 reset MFA for a new starter,INC-41176
+2026-09-15 08:59:00,ivan.medina@woodgrove.example,Security Administrator,4,INC-43577 update Conditional Access exclusion for the audit,INC-43577
+2026-09-15 15:53:00,jorge.ramos@woodgrove.example,Intune Administrator,4,INC-48029 quarterly access review follow-up,INC-48029
+2026-09-16 08:39:00,elena.torres@woodgrove.example,User Administrator,4,INC-43235 Intune policy change approved in CAB,INC-43235
+2026-09-16 15:30:00,auditor.ext@woodgrove.example,Global Reader,4,INC-44479 SharePoint site for the new fund,INC-44479
+2026-09-16 16:37:00,diego.cano@woodgrove.example,Security Administrator,4,INC-46503 investigate a Defender alert on a laptop,INC-46503
+2026-09-16 17:30:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-45862 reset MFA for a new starter,INC-45862
+2026-09-16 19:42:00,ana.ruiz@woodgrove.example,Exchange Administrator,8,INC-43997 reset MFA for a new starter,INC-43997
+2026-09-17 10:05:00,elena.torres@woodgrove.example,Helpdesk Administrator,2,INC-41895 mailbox permissions for the finance team,INC-41895
+2026-09-17 14:13:00,marcos.ibanez@woodgrove.example,Conditional Access Administrator,8,INC-48614 quarterly access review follow-up,INC-48614
+2026-09-17 16:07:00,victor.garrido@woodgrove.example,Teams Administrator,4,INC-43774 app registration secret rotation,INC-43774
+2026-09-18 12:35:00,victor.garrido@woodgrove.example,Teams Administrator,2,INC-43192 transport rule change for the compliance team,INC-43192
+2026-09-18 13:34:00,marcos.ibanez@woodgrove.example,Global Reader,4,INC-43155 investigate a Defender alert on a laptop,INC-43155
+2026-09-18 15:32:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-46429 transport rule change for the compliance team,INC-46429
+2026-09-19 07:04:00,ana.ruiz@woodgrove.example,Authentication Administrator,8,INC-41139 SharePoint site for the new fund,INC-41139
+2026-09-19 10:14:00,elena.prieto@woodgrove.example,Application Administrator,4,INC-43505 add licences for the Lisbon office,INC-43505
+2026-09-19 16:17:00,rosa.lopez@woodgrove.example,Helpdesk Administrator,8,INC-47268 transport rule change for the compliance team,INC-47268
+2026-09-19 16:21:00,alba.gil@woodgrove.example,Security Administrator,1,INC-47234 unlock and reset password for a trader,INC-47234
+2026-09-19 19:48:00,marta.sanchez@woodgrove.example,Helpdesk Administrator,2,INC-49754 Intune policy change approved in CAB,INC-49754
+2026-09-20 08:57:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-47845 Teams room account setup,INC-47845
+2026-09-20 10:48:00,elena.prieto@woodgrove.example,Conditional Access Administrator,4,INC-45500 Teams room account setup,INC-45500
+2026-09-21 08:36:00,victor.ramos@woodgrove.example,Helpdesk Administrator,4,admin,
+2026-09-21 09:46:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-47722 Teams room account setup,INC-47722
+2026-09-21 14:30:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-49281 reset MFA for a new starter,INC-49281
+2026-09-21 16:23:00,ana.ruiz@woodgrove.example,Helpdesk Administrator,2,INC-49901 mailbox permissions for the finance team,INC-49901
+2026-09-21 17:32:00,ana.ruiz@woodgrove.example,Exchange Administrator,8,INC-46521 investigate a Defender alert on a laptop,INC-46521
+2026-09-21 18:44:00,marcos.ibanez@woodgrove.example,Conditional Access Administrator,1,INC-48988 add licences for the Lisbon office,INC-48988
+2026-09-22 08:12:00,sara.lozano@woodgrove.example,Security Administrator,1,INC-46181 add licences for the Lisbon office,INC-46181
+2026-09-22 12:24:00,carlos.navarro@woodgrove.example,Global Reader,2,INC-48115 investigate a Defender alert on a laptop,INC-48115
+2026-09-22 14:18:00,ana.ruiz@woodgrove.example,Authentication Administrator,4,INC-47937 add licences for the Lisbon office,INC-47937
+2026-09-22 19:31:00,ines.gil@woodgrove.example,Helpdesk Administrator,4,INC-42492 reset MFA for a new starter,INC-42492
+2026-09-23 14:43:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-46650 reset MFA for a new starter,INC-46650
+2026-09-24 09:47:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-46640 quarterly access review follow-up,INC-46640
+2026-09-24 14:20:00,carmen.vazquez@woodgrove.example,Helpdesk Administrator,4,INC-43906 quarterly access review follow-up,INC-43906
+2026-09-25 08:17:00,luis.marin@woodgrove.example,Exchange Administrator,2,x,
+2026-09-25 12:03:00,ivan.medina@woodgrove.example,Security Administrator,1,INC-44154 investigate a Defender alert on a laptop,INC-44154
+2026-09-25 13:38:00,marta.sanchez@woodgrove.example,Authentication Administrator,2,INC-47340 investigate a Defender alert on a laptop,INC-47340
+2026-09-25 18:31:00,elena.prieto@woodgrove.example,Application Administrator,8,INC-44735 quarterly access review follow-up,INC-44735
+2026-09-25 19:19:00,marta.sanchez@woodgrove.example,Authentication Administrator,8,INC-43846 mailbox permissions for the finance team,INC-43846
+2026-09-26 07:58:00,miguel.castro@woodgrove.example,Intune Administrator,8,INC-47297 SharePoint site for the new fund,INC-47297
+2026-09-26 09:03:00,laura.vega@woodgrove.example,Global Administrator,2,INC-49235 reset MFA for a new starter,INC-49235
+2026-09-26 10:04:00,beatriz.molina@woodgrove.example,SharePoint Administrator,1,INC-46115 reset MFA for a new starter,INC-46115
+2026-09-26 11:58:00,alba.gil@woodgrove.example,Security Administrator,2,INC-46879 reset MFA for a new starter,INC-46879
+2026-09-26 14:16:00,elena.torres@woodgrove.example,Helpdesk Administrator,2,INC-47816 unlock and reset password for a trader,INC-47816
+2026-09-26 16:55:00,elena.prieto@woodgrove.example,Conditional Access Administrator,1,INC-48953 Intune policy change approved in CAB,INC-48953
+2026-09-27 10:41:00,ivan.medina@woodgrove.example,Security Administrator,2,INC-49645 quarterly access review follow-up,INC-49645
+2026-09-27 13:53:00,hugo.iglesias@woodgrove.example,SharePoint Administrator,4,INC-42977 Intune policy change approved in CAB,INC-42977
+2026-09-27 16:14:00,risk.team@woodgrove.example,Global Reader,2,INC-41547 update Conditional Access exclusion for the audit,INC-41547
+2026-09-28 09:59:00,laura.vega@woodgrove.example,Global Administrator,8,INC-44547 quarterly access review follow-up,INC-44547
+2026-09-28 10:15:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-42790 add licences for the Lisbon office,INC-42790
+2026-09-28 12:13:00,carlos.navarro@woodgrove.example,Billing Administrator,4,INC-47105 SharePoint site for the new fund,INC-47105
+2026-09-28 14:49:00,laura.vega@woodgrove.example,Global Administrator,4,INC-42059 SharePoint site for the new fund,INC-42059
+2026-09-28 16:57:00,jorge.ramos@woodgrove.example,Intune Administrator,2,INC-47438 reset MFA for a new starter,INC-47438
+2026-09-28 19:03:00,miguel.castro@woodgrove.example,Intune Administrator,8,INC-46464 Teams room account setup,INC-46464
+2026-09-29 07:48:00,carmen.vazquez@woodgrove.example,User Administrator,8,INC-42824 reset MFA for a new starter,INC-42824
+2026-09-29 08:35:00,alba.gil@woodgrove.example,Security Administrator,1,INC-45233 SharePoint site for the new fund,INC-45233
+2026-09-29 15:19:00,elena.prieto@woodgrove.example,Privileged Role Administrator,4,INC-48838 update Conditional Access exclusion for the audit,INC-48838
+2026-09-29 16:08:00,rosa.lopez@woodgrove.example,Helpdesk Administrator,4,INC-44598 add licences for the Lisbon office,INC-44598
+2026-09-29 19:13:00,elena.prieto@woodgrove.example,Privileged Role Administrator,2,INC-41087 investigate a Defender alert on a laptop,INC-41087
+2026-09-30 08:39:00,carlos.navarro@woodgrove.example,Billing Administrator,8,INC-42984 app registration secret rotation,INC-42984
+2026-09-30 10:58:00,ines.gil@woodgrove.example,Helpdesk Administrator,8,INC-42057 reset MFA for a new starter,INC-42057
+2026-09-30 11:46:00,elena.torres@woodgrove.example,Helpdesk Administrator,2,INC-47022 app registration secret rotation,INC-47022
+2026-09-30 14:16:00,marcos.ibanez@woodgrove.example,Security Administrator,1,INC-48303 unlock and reset password for a trader,INC-48303
+2026-09-30 15:44:00,carlos.navarro@woodgrove.example,Global Reader,8,INC-49580 unlock and reset password for a trader,INC-49580
+2026-10-01 07:59:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-48119 update Conditional Access exclusion for the audit,INC-48119
+2026-10-01 10:41:00,jorge.ramos@woodgrove.example,Intune Administrator,1,INC-48359 mailbox permissions for the finance team,INC-48359
+2026-10-01 12:33:00,marcos.ibanez@woodgrove.example,Security Administrator,1,INC-43637 unlock and reset password for a trader,INC-43637
+2026-10-01 16:04:00,elena.torres@woodgrove.example,User Administrator,2,INC-46346 unlock and reset password for a trader,INC-46346
+2026-10-01 16:20:00,ines.gil@woodgrove.example,Helpdesk Administrator,2,INC-42436 reset MFA for a new starter,INC-42436
+2026-10-01 19:43:00,sara.lozano@woodgrove.example,Security Administrator,4,INC-41280 investigate a Defender alert on a laptop,INC-41280
+2026-10-02 15:06:00,adrian.serrano@woodgrove.example,Teams Administrator,4,BAU,
+2026-10-02 18:42:00,ivan.medina@woodgrove.example,Security Administrator,4,INC-44860 unlock and reset password for a trader,INC-44860
+2026-10-03 10:40:00,carlos.navarro@woodgrove.example,Global Reader,2,INC-44231 mailbox permissions for the finance team,INC-44231
+2026-10-03 11:59:00,javier.ortega@woodgrove.example,Global Administrator,4,INC-41548 add licences for the Lisbon office,INC-41548
+2026-10-03 12:23:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-48203 add licences for the Lisbon office,INC-48203
+2026-10-03 13:17:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-42606 quarterly access review follow-up,INC-42606
+2026-10-04 12:19:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-43279 app registration secret rotation,INC-43279
+2026-10-04 17:54:00,teresa.mendez@woodgrove.example,Intune Administrator,4,INC-42110 quarterly access review follow-up,INC-42110
+2026-10-04 19:53:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-42059 add licences for the Lisbon office,INC-42059
+2026-10-05 13:19:00,ines.suarez@woodgrove.example,Intune Administrator,4,INC-46317 app registration secret rotation,INC-46317
+2026-10-05 19:32:00,laura.vega@woodgrove.example,Global Administrator,4,INC-42304 investigate a Defender alert on a laptop,INC-42304
+2026-10-06 10:26:00,jorge.ramos@woodgrove.example,Intune Administrator,8,INC-49752 mailbox permissions for the finance team,INC-49752
+2026-10-06 11:22:00,ana.ruiz@woodgrove.example,Helpdesk Administrator,1,INC-43484 transport rule change for the compliance team,INC-43484
+2026-10-06 14:08:00,sara.lozano@woodgrove.example,Global Reader,4,INC-45075 add licences for the Lisbon office,INC-45075
+2026-10-06 14:43:00,adrian.serrano@woodgrove.example,Intune Administrator,4,INC-41849 investigate a Defender alert on a laptop,INC-41849
+2026-10-07 12:13:00,alba.gil@woodgrove.example,Security Administrator,2,INC-48876 investigate a Defender alert on a laptop,INC-48876
+2026-10-07 15:50:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-43071 update Conditional Access exclusion for the audit,INC-43071
+2026-10-07 16:20:00,rosa.lopez@woodgrove.example,Helpdesk Administrator,4,INC-43854 mailbox permissions for the finance team,INC-43854
+2026-10-07 17:06:00,adrian.serrano@woodgrove.example,Teams Administrator,2,INC-49616 transport rule change for the compliance team,INC-49616
+2026-10-07 18:19:00,carmen.vazquez@woodgrove.example,Helpdesk Administrator,2,INC-42150 transport rule change for the compliance team,INC-42150
+2026-10-07 18:36:00,ana.ruiz@woodgrove.example,Authentication Administrator,2,INC-45031 investigate a Defender alert on a laptop,INC-45031
+2026-10-08 10:27:00,ana.ruiz@woodgrove.example,Authentication Administrator,4,INC-49411 app registration secret rotation,INC-49411
+2026-10-08 18:09:00,carlos.navarro@woodgrove.example,Billing Administrator,2,INC-45656 mailbox permissions for the finance team,INC-45656
+2026-10-08 19:52:00,victor.garrido@woodgrove.example,Teams Administrator,2,INC-48951 app registration secret rotation,INC-48951
+2026-10-09 07:45:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-47865 add licences for the Lisbon office,INC-47865
+2026-10-09 17:12:00,ines.gil@woodgrove.example,Helpdesk Administrator,2,work,
+2026-10-09 18:48:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-42357 app registration secret rotation,INC-42357
+2026-10-10 10:35:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-48293 investigate a Defender alert on a laptop,INC-48293
+2026-10-10 11:47:00,ana.ruiz@woodgrove.example,Exchange Administrator,8,INC-45211 Intune policy change approved in CAB,INC-45211
+2026-10-10 13:04:00,javier.ortega@woodgrove.example,Global Administrator,4,INC-44211 Intune policy change approved in CAB,INC-44211
+2026-10-10 15:30:00,ana.ruiz@woodgrove.example,User Administrator,2,INC-45789 quarterly access review follow-up,INC-45789
+2026-10-10 16:53:00,marta.sanchez@woodgrove.example,Helpdesk Administrator,2,INC-43637 investigate a Defender alert on a laptop,INC-43637
+2026-10-10 17:31:00,ruben.rubio@woodgrove.example,Exchange Administrator,1,INC-45436 app registration secret rotation,INC-45436
+2026-10-10 19:27:00,noelia.sanz@woodgrove.example,Exchange Administrator,8,INC-49903 add licences for the Lisbon office,INC-49903
+2026-10-11 12:04:00,sara.lozano@woodgrove.example,Security Administrator,4,INC-45896 Teams room account setup,INC-45896
+2026-10-11 12:44:00,rosa.lopez@woodgrove.example,Helpdesk Administrator,1,INC-43181 add licences for the Lisbon office,INC-43181
+2026-10-11 13:54:00,beatriz.molina@woodgrove.example,SharePoint Administrator,4,INC-46775 unlock and reset password for a trader,INC-46775
+2026-10-11 17:49:00,auditor.ext@woodgrove.example,Global Reader,2,INC-48702 Teams room account setup,INC-48702
+2026-10-11 18:51:00,ana.ruiz@woodgrove.example,Helpdesk Administrator,4,INC-49451 quarterly access review follow-up,INC-49451
+2026-10-12 08:03:00,ana.ruiz@woodgrove.example,Exchange Administrator,1,INC-45332 unlock and reset password for a trader,INC-45332
+2026-10-12 11:04:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-49541 update Conditional Access exclusion for the audit,INC-49541
+2026-10-12 11:15:00,marcos.ibanez@woodgrove.example,Security Administrator,8,INC-47427 app registration secret rotation,INC-47427
+2026-10-12 11:24:00,elena.prieto@woodgrove.example,Conditional Access Administrator,4,INC-41360 unlock and reset password for a trader,INC-41360
+2026-10-12 13:13:00,miguel.castro@woodgrove.example,Intune Administrator,2,INC-45224 update Conditional Access exclusion for the audit,INC-45224
+2026-10-12 14:10:00,ines.gil@woodgrove.example,Helpdesk Administrator,2,INC-49886 add licences for the Lisbon office,INC-49886
+2026-10-12 15:17:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-42702 add licences for the Lisbon office,INC-42702
+2026-10-12 15:20:00,javier.ortega@woodgrove.example,Global Administrator,4,INC-48213 Intune policy change approved in CAB,INC-48213
+2026-10-12 18:57:00,beatriz.molina@woodgrove.example,SharePoint Administrator,2,INC-49568 investigate a Defender alert on a laptop,INC-49568
+2026-10-13 11:20:00,ana.ruiz@woodgrove.example,Exchange Administrator,1,INC-44055 unlock and reset password for a trader,INC-44055
+2026-10-13 14:32:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-44526 add licences for the Lisbon office,INC-44526
+2026-10-13 14:34:00,j.whitfield_northbridge-consulting.example#EXT#,Application Administrator,4,fix,
+2026-10-13 17:08:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,fix,
+2026-10-14 08:18:00,marta.sanchez@woodgrove.example,User Administrator,4,INC-48594 SharePoint site for the new fund,INC-48594
+2026-10-14 11:29:00,ines.suarez@woodgrove.example,Intune Administrator,4,INC-46673 SharePoint site for the new fund,INC-46673
+2026-10-14 12:10:00,victor.garrido@woodgrove.example,Teams Administrator,2,INC-41381 unlock and reset password for a trader,INC-41381
+2026-10-14 12:34:00,jorge.ramos@woodgrove.example,Intune Administrator,2,INC-43737 transport rule change for the compliance team,INC-43737
+2026-10-14 17:00:00,hugo.iglesias@woodgrove.example,SharePoint Administrator,2,INC-46452 quarterly access review follow-up,INC-46452
+2026-10-14 17:09:00,alba.gil@woodgrove.example,Security Administrator,4,INC-43491 investigate a Defender alert on a laptop,INC-43491
+2026-10-15 09:36:00,clara.ortiz@woodgrove.example,Intune Administrator,4,INC-42734 mailbox permissions for the finance team,INC-42734
+2026-10-15 09:59:00,victor.garrido@woodgrove.example,Teams Administrator,1,INC-48649 Intune policy change approved in CAB,INC-48649
+2026-10-15 10:35:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-49704 mailbox permissions for the finance team,INC-49704
+2026-10-15 10:52:00,ana.ruiz@woodgrove.example,User Administrator,4,INC-41052 mailbox permissions for the finance team,INC-41052
+2026-10-15 15:12:00,carmen.vazquez@woodgrove.example,User Administrator,4,INC-47427 app registration secret rotation,INC-47427
+2026-10-16 09:19:00,miguel.castro@woodgrove.example,Intune Administrator,2,INC-42415 transport rule change for the compliance team,INC-42415
+2026-10-16 10:23:00,ines.suarez@woodgrove.example,Intune Administrator,8,INC-48234 add licences for the Lisbon office,INC-48234
+2026-10-16 12:34:00,ruben.rubio@woodgrove.example,Exchange Administrator,4,INC-42813 app registration secret rotation,INC-42813
+2026-10-17 09:34:00,carmen.vazquez@woodgrove.example,Helpdesk Administrator,8,INC-45158 investigate a Defender alert on a laptop,INC-45158
+2026-10-17 11:50:00,ines.gil@woodgrove.example,Helpdesk Administrator,2,INC-44954 Intune policy change approved in CAB,INC-44954
+2026-10-17 19:26:00,ana.ruiz@woodgrove.example,Exchange Administrator,8,INC-43594 quarterly access review follow-up,INC-43594
+2026-10-17 19:36:00,marta.sanchez@woodgrove.example,Authentication Administrator,1,INC-44629 transport rule change for the compliance team,INC-44629
+2026-10-17 19:51:00,sara.lozano@woodgrove.example,Global Reader,2,INC-44914 Teams room account setup,INC-44914
+2026-10-18 07:13:00,ana.ruiz@woodgrove.example,User Administrator,8,admin,
+2026-10-18 08:09:00,noelia.sanz@woodgrove.example,Exchange Administrator,8,INC-45286 transport rule change for the compliance team,INC-45286
+2026-10-18 08:50:00,noelia.sanz@woodgrove.example,Teams Administrator,2,INC-44157 Intune policy change approved in CAB,INC-44157
+2026-10-18 19:09:00,ruben.rubio@woodgrove.example,Exchange Administrator,4,INC-47159 mailbox permissions for the finance team,INC-47159
+2026-10-19 10:11:00,noelia.sanz@woodgrove.example,Teams Administrator,2,INC-49334 update Conditional Access exclusion for the audit,INC-49334
+2026-10-19 19:18:00,marcos.ibanez@woodgrove.example,Global Reader,2,INC-49767 Intune policy change approved in CAB,INC-49767
+2026-10-19 19:20:00,carmen.vazquez@woodgrove.example,User Administrator,1,INC-45740 Teams room account setup,INC-45740
+2026-10-20 08:03:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-44178 investigate a Defender alert on a laptop,INC-44178
+2026-10-20 11:42:00,marta.sanchez@woodgrove.example,Helpdesk Administrator,2,INC-46233 investigate a Defender alert on a laptop,INC-46233
+2026-10-20 12:24:00,sara.lozano@woodgrove.example,Security Administrator,4,INC-43022 app registration secret rotation,INC-43022
+2026-10-20 16:14:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-45612 transport rule change for the compliance team,INC-45612
+2026-10-21 17:56:00,marcos.ibanez@woodgrove.example,Conditional Access Administrator,2,INC-48566 mailbox permissions for the finance team,INC-48566
+2026-10-21 19:16:00,alvaro.navarro@woodgrove.example,User Administrator,8,INC-49747 mailbox permissions for the finance team,INC-49747
+2026-10-22 15:27:00,elena.prieto@woodgrove.example,Application Administrator,4,INC-41387 SharePoint site for the new fund,INC-41387
+2026-10-22 19:50:00,jorge.ramos@woodgrove.example,Intune Administrator,2,INC-45874 Intune policy change approved in CAB,INC-45874
+2026-10-23 09:42:00,elena.torres@woodgrove.example,Helpdesk Administrator,1,INC-41812 unlock and reset password for a trader,INC-41812
+2026-10-23 15:10:00,elena.prieto@woodgrove.example,Application Administrator,4,INC-43241 mailbox permissions for the finance team,INC-43241
+2026-10-24 10:55:00,alba.gil@woodgrove.example,Security Administrator,8,INC-43799 app registration secret rotation,INC-43799
+2026-10-24 11:53:00,noelia.sanz@woodgrove.example,Exchange Administrator,4,INC-42632 app registration secret rotation,INC-42632
+2026-10-24 13:43:00,miguel.castro@woodgrove.example,Intune Administrator,2,INC-49072 transport rule change for the compliance team,INC-49072
+2026-10-24 14:33:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-46886 investigate a Defender alert on a laptop,INC-46886
+2026-10-24 14:41:00,luis.marin@woodgrove.example,Exchange Administrator,2,BAU,
+2026-10-24 19:47:00,elena.prieto@woodgrove.example,Application Administrator,2,INC-49638 unlock and reset password for a trader,INC-49638
+2026-10-25 09:58:00,victor.garrido@woodgrove.example,Teams Administrator,1,INC-46561 update Conditional Access exclusion for the audit,INC-46561
+2026-10-25 10:59:00,elena.torres@woodgrove.example,User Administrator,8,INC-49384 reset MFA for a new starter,INC-49384
+2026-10-25 12:00:00,marcos.ibanez@woodgrove.example,Conditional Access Administrator,8,INC-46849 update Conditional Access exclusion for the audit,INC-46849
+2026-10-25 16:15:00,marta.sanchez@woodgrove.example,User Administrator,8,INC-47621 transport rule change for the compliance team,INC-47621
+2026-10-25 18:31:00,sara.lozano@woodgrove.example,Global Reader,8,INC-42169 quarterly access review follow-up,INC-42169
+2026-10-25 19:15:00,marcos.ibanez@woodgrove.example,Global Reader,4,.,
+2026-10-25 19:26:00,ines.gil@woodgrove.example,Authentication Administrator,4,.,
+2026-10-25 19:59:00,jorge.ramos@woodgrove.example,Intune Administrator,1,INC-44431 app registration secret rotation,INC-44431
+2026-10-26 09:39:00,teresa.mendez@woodgrove.example,Intune Administrator,2,INC-44711 mailbox permissions for the finance team,INC-44711
+2026-10-26 11:01:00,jorge.ramos@woodgrove.example,Intune Administrator,2,INC-48599 Intune policy change approved in CAB,INC-48599
+2026-10-26 14:24:00,noelia.sanz@woodgrove.example,Teams Administrator,8,INC-42809 transport rule change for the compliance team,INC-42809
+2026-10-26 14:34:00,noelia.sanz@woodgrove.example,Exchange Administrator,8,INC-44995 SharePoint site for the new fund,INC-44995
+2026-10-26 14:51:00,miguel.castro@woodgrove.example,Intune Administrator,4,INC-43801 update Conditional Access exclusion for the audit,INC-43801
+2026-10-26 15:45:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-47443 mailbox permissions for the finance team,INC-47443
+2026-10-27 07:04:00,javier.ortega@woodgrove.example,Global Administrator,1,INC-43377 unlock and reset password for a trader,INC-43377
+2026-10-27 12:22:00,elena.prieto@woodgrove.example,Conditional Access Administrator,1,INC-48142 unlock and reset password for a trader,INC-48142
+2026-10-27 12:26:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-49481 Intune policy change approved in CAB,INC-49481
+2026-10-27 14:07:00,sara.lozano@woodgrove.example,Global Reader,4,INC-48361 SharePoint site for the new fund,INC-48361
+2026-10-27 14:34:00,beatriz.molina@woodgrove.example,SharePoint Administrator,4,INC-42628 quarterly access review follow-up,INC-42628
+2026-10-27 16:11:00,jorge.ramos@woodgrove.example,Intune Administrator,4,INC-42587 unlock and reset password for a trader,INC-42587
+2026-10-27 17:50:00,elena.torres@woodgrove.example,Helpdesk Administrator,4,INC-48712 transport rule change for the compliance team,INC-48712
+2026-10-28 14:48:00,ines.gil@woodgrove.example,Authentication Administrator,4,.,
+2026-10-28 17:41:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-45808 SharePoint site for the new fund,INC-45808
+2026-10-29 10:22:00,marcos.ibanez@woodgrove.example,Conditional Access Administrator,4,INC-48763 SharePoint site for the new fund,INC-48763
+2026-10-29 10:50:00,marcos.ibanez@woodgrove.example,Global Reader,8,INC-49843 Intune policy change approved in CAB,INC-49843
+2026-10-29 16:49:00,ines.gil@woodgrove.example,Helpdesk Administrator,1,.,
+2026-10-30 07:11:00,ana.ruiz@woodgrove.example,User Administrator,2,INC-43930 Intune policy change approved in CAB,INC-43930
+2026-10-30 08:49:00,carmen.vazquez@woodgrove.example,Helpdesk Administrator,2,INC-41098 mailbox permissions for the finance team,INC-41098
+2026-10-30 11:47:00,carlos.navarro@woodgrove.example,Global Reader,4,INC-43637 reset MFA for a new starter,INC-43637
+2026-10-30 11:51:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-46935 quarterly access review follow-up,INC-46935
+2026-10-30 17:26:00,adrian.serrano@woodgrove.example,Teams Administrator,8,x,
+2026-10-30 18:27:00,marta.sanchez@woodgrove.example,Helpdesk Administrator,4,INC-45990 Teams room account setup,INC-45990
+2026-10-31 07:29:00,clara.ortiz@woodgrove.example,Intune Administrator,2,INC-44976 quarterly access review follow-up,INC-44976
+2026-10-31 11:56:00,ana.ruiz@woodgrove.example,Exchange Administrator,1,INC-43872 app registration secret rotation,INC-43872
+2026-10-31 15:37:00,ivan.medina@woodgrove.example,Security Administrator,2,INC-48977 reset MFA for a new starter,INC-48977
+2026-11-01 12:17:00,ana.ruiz@woodgrove.example,Authentication Administrator,4,INC-44270 app registration secret rotation,INC-44270
+2026-11-01 15:50:00,marcos.ibanez@woodgrove.example,Conditional Access Administrator,8,INC-43049 update Conditional Access exclusion for the audit,INC-43049
+2026-11-01 17:32:00,carmen.vazquez@woodgrove.example,User Administrator,2,INC-46468 Teams room account setup,INC-46468
+2026-11-01 18:26:00,luis.marin@woodgrove.example,Exchange Administrator,2,work,
+2026-11-02 09:47:00,marta.sanchez@woodgrove.example,Authentication Administrator,4,INC-41202 Teams room account setup,INC-41202
+2026-11-02 10:45:00,carmen.vazquez@woodgrove.example,User Administrator,8,INC-43678 quarterly access review follow-up,INC-43678
+2026-11-03 09:47:00,ines.gil@woodgrove.example,Authentication Administrator,4,INC-46896 SharePoint site for the new fund,INC-46896
+2026-11-03 10:10:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-48422 add licences for the Lisbon office,INC-48422
+2026-11-03 11:51:00,marcos.ibanez@woodgrove.example,Global Reader,4,INC-46370 reset MFA for a new starter,INC-46370
+2026-11-04 08:11:00,marcos.ibanez@woodgrove.example,Conditional Access Administrator,2,INC-41404 update Conditional Access exclusion for the audit,INC-41404
+2026-11-04 08:35:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-45583 quarterly access review follow-up,INC-45583
+2026-11-04 11:31:00,marcos.ibanez@woodgrove.example,Global Reader,4,INC-43546 app registration secret rotation,INC-43546
+2026-11-04 19:18:00,marta.sanchez@woodgrove.example,User Administrator,2,INC-41536 update Conditional Access exclusion for the audit,INC-41536
+2026-11-05 10:22:00,adrian.serrano@woodgrove.example,Teams Administrator,4,x,
+2026-11-05 14:30:00,noelia.sanz@woodgrove.example,Teams Administrator,4,INC-45926 investigate a Defender alert on a laptop,INC-45926
+2026-11-05 19:16:00,alba.gil@woodgrove.example,Security Administrator,4,INC-47480 app registration secret rotation,INC-47480
+2026-11-06 08:43:00,clara.ortiz@woodgrove.example,Intune Administrator,1,INC-45079 Intune policy change approved in CAB,INC-45079
+2026-11-06 09:07:00,laura.vega@woodgrove.example,Global Administrator,8,INC-44409 reset MFA for a new starter,INC-44409
+2026-11-06 10:30:00,diego.cano@woodgrove.example,Security Administrator,4,INC-44207 app registration secret rotation,INC-44207
+2026-11-06 14:52:00,ines.gil@woodgrove.example,Authentication Administrator,8,tasks,
+2026-11-06 16:26:00,elena.torres@woodgrove.example,Helpdesk Administrator,4,INC-49410 reset MFA for a new starter,INC-49410
+2026-11-06 17:09:00,ines.gil@woodgrove.example,Helpdesk Administrator,8,x,
+2026-11-07 07:16:00,elena.torres@woodgrove.example,Helpdesk Administrator,4,INC-47387 app registration secret rotation,INC-47387
+2026-11-07 07:54:00,adrian.serrano@woodgrove.example,Intune Administrator,4,support,
+2026-11-07 08:25:00,elena.torres@woodgrove.example,Helpdesk Administrator,1,INC-46884 Teams room account setup,INC-46884
+2026-11-07 09:32:00,elena.prieto@woodgrove.example,Application Administrator,4,INC-41379 investigate a Defender alert on a laptop,INC-41379
+2026-11-07 12:45:00,marcos.ibanez@woodgrove.example,Security Administrator,4,INC-42357 add licences for the Lisbon office,INC-42357
+2026-11-08 11:12:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-43124 reset MFA for a new starter,INC-43124
+2026-11-08 12:15:00,ana.ruiz@woodgrove.example,Exchange Administrator,8,INC-47640 transport rule change for the compliance team,INC-47640
+2026-11-08 13:27:00,carmen.vazquez@woodgrove.example,User Administrator,2,INC-41879 reset MFA for a new starter,INC-41879
+2026-11-08 15:24:00,clara.ortiz@woodgrove.example,Intune Administrator,4,INC-48891 quarterly access review follow-up,INC-48891
+2026-11-09 07:35:00,j.whitfield_northbridge-consulting.example#EXT#,Application Administrator,4,INC-49730 SharePoint site for the new fund,INC-49730
+2026-11-09 08:58:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-42039 update Conditional Access exclusion for the audit,INC-42039
+2026-11-09 10:57:00,rosa.lopez@woodgrove.example,Helpdesk Administrator,1,INC-49119 SharePoint site for the new fund,INC-49119
+2026-11-09 11:44:00,diego.cano@woodgrove.example,Security Administrator,2,INC-41845 unlock and reset password for a trader,INC-41845
+2026-11-09 13:23:00,carmen.vazquez@woodgrove.example,Helpdesk Administrator,2,INC-45723 unlock and reset password for a trader,INC-45723
+2026-11-09 15:04:00,pedro.santos@woodgrove.example,Global Administrator,8,INC-48646 Intune policy change approved in CAB,INC-48646
+2026-11-10 07:56:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-41349 Teams room account setup,INC-41349
+2026-11-10 08:30:00,ana.ruiz@woodgrove.example,Helpdesk Administrator,2,INC-44765 investigate a Defender alert on a laptop,INC-44765
+2026-11-10 13:13:00,ana.ruiz@woodgrove.example,Exchange Administrator,8,INC-46960 Intune policy change approved in CAB,INC-46960
+2026-11-10 14:53:00,rosa.lopez@woodgrove.example,Helpdesk Administrator,2,INC-47293 add licences for the Lisbon office,INC-47293
+2026-11-10 15:01:00,ana.ruiz@woodgrove.example,Exchange Administrator,1,INC-49345 add licences for the Lisbon office,INC-49345
+2026-11-11 13:08:00,marta.sanchez@woodgrove.example,Authentication Administrator,1,INC-42299 Teams room account setup,INC-42299
+2026-11-11 14:23:00,auditor.ext@woodgrove.example,Global Reader,1,INC-49801 SharePoint site for the new fund,INC-49801
+2026-11-12 15:01:00,clara.ortiz@woodgrove.example,Intune Administrator,2,INC-43394 transport rule change for the compliance team,INC-43394
+2026-11-12 16:52:00,ana.ruiz@woodgrove.example,Exchange Administrator,1,INC-47341 investigate a Defender alert on a laptop,INC-47341
+2026-11-12 17:14:00,hugo.iglesias@woodgrove.example,SharePoint Administrator,4,INC-49069 Intune policy change approved in CAB,INC-49069
+2026-11-13 08:36:00,carlos.navarro@woodgrove.example,Global Reader,2,INC-43641 add licences for the Lisbon office,INC-43641
+2026-11-14 09:56:00,diego.cano@woodgrove.example,Security Administrator,2,INC-48258 app registration secret rotation,INC-48258
+2026-11-14 13:21:00,clara.ortiz@woodgrove.example,Intune Administrator,1,INC-49635 app registration secret rotation,INC-49635
+2026-11-14 16:43:00,carlos.navarro@woodgrove.example,Billing Administrator,2,INC-42052 unlock and reset password for a trader,INC-42052
+2026-11-14 18:06:00,ana.ruiz@woodgrove.example,Exchange Administrator,8,INC-45435 SharePoint site for the new fund,INC-45435
+2026-11-14 18:42:00,carmen.vazquez@woodgrove.example,Helpdesk Administrator,1,INC-43936 transport rule change for the compliance team,INC-43936
+2026-11-15 10:58:00,carmen.vazquez@woodgrove.example,Helpdesk Administrator,2,BAU,
+2026-11-15 12:41:00,elena.torres@woodgrove.example,User Administrator,8,INC-46099 reset MFA for a new starter,INC-46099
+2026-11-15 14:26:00,ines.suarez@woodgrove.example,Intune Administrator,8,INC-49074 Teams room account setup,INC-49074
+2026-11-16 07:42:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-49086 SharePoint site for the new fund,INC-49086
+2026-11-16 08:26:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-48230 SharePoint site for the new fund,INC-48230
+2026-11-16 10:27:00,adrian.serrano@woodgrove.example,Intune Administrator,2,INC-44361 transport rule change for the compliance team,INC-44361
+2026-11-16 12:56:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-41286 Intune policy change approved in CAB,INC-41286
+2026-11-16 15:27:00,adrian.serrano@woodgrove.example,Intune Administrator,4,fix,
+2026-11-16 16:25:00,ana.ruiz@woodgrove.example,Exchange Administrator,8,tasks,
+2026-11-16 18:15:00,noelia.sanz@woodgrove.example,Teams Administrator,2,INC-42388 Teams room account setup,INC-42388
+2026-11-16 19:17:00,sara.lozano@woodgrove.example,Global Reader,4,INC-43417 investigate a Defender alert on a laptop,INC-43417
+2026-11-16 19:30:00,ana.ruiz@woodgrove.example,Exchange Administrator,1,INC-45899 add licences for the Lisbon office,INC-45899
+2026-11-17 08:23:00,carmen.vazquez@woodgrove.example,User Administrator,1,INC-48735 unlock and reset password for a trader,INC-48735
+2026-11-17 08:51:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-45327 reset MFA for a new starter,INC-45327
+2026-11-17 11:15:00,clara.ortiz@woodgrove.example,Intune Administrator,2,INC-45884 Teams room account setup,INC-45884
+2026-11-17 19:05:00,ana.ruiz@woodgrove.example,Exchange Administrator,1,INC-44467 SharePoint site for the new fund,INC-44467
+2026-11-18 10:32:00,victor.ramos@woodgrove.example,Helpdesk Administrator,2,x,
+2026-11-18 11:25:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-45591 transport rule change for the compliance team,INC-45591
+2026-11-18 12:36:00,marta.sanchez@woodgrove.example,Authentication Administrator,8,INC-46933 SharePoint site for the new fund,INC-46933
+2026-11-18 18:44:00,carmen.vazquez@woodgrove.example,Helpdesk Administrator,2,INC-41787 SharePoint site for the new fund,INC-41787
+2026-11-18 19:46:00,carmen.vazquez@woodgrove.example,User Administrator,2,INC-48726 quarterly access review follow-up,INC-48726
+2026-11-19 08:32:00,victor.garrido@woodgrove.example,Teams Administrator,1,INC-44682 add licences for the Lisbon office,INC-44682
+2026-11-19 11:49:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-44169 Intune policy change approved in CAB,INC-44169
+2026-11-19 14:12:00,victor.garrido@woodgrove.example,Teams Administrator,8,INC-44878 Teams room account setup,INC-44878
+2026-11-19 15:13:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-46812 mailbox permissions for the finance team,INC-46812
+2026-11-20 08:42:00,ines.gil@woodgrove.example,Authentication Administrator,1,BAU,
+2026-11-20 15:20:00,diego.cano@woodgrove.example,Security Administrator,4,INC-47599 unlock and reset password for a trader,INC-47599
+2026-11-21 07:12:00,sara.lozano@woodgrove.example,Security Administrator,4,INC-44880 reset MFA for a new starter,INC-44880
+2026-11-21 14:01:00,ines.suarez@woodgrove.example,Intune Administrator,4,INC-44756 investigate a Defender alert on a laptop,INC-44756
+2026-11-21 19:25:00,laura.vega@woodgrove.example,Global Administrator,4,INC-45023 transport rule change for the compliance team,INC-45023
+2026-11-22 08:15:00,sara.lozano@woodgrove.example,Security Administrator,8,INC-47737 Teams room account setup,INC-47737
+2026-11-22 11:09:00,javier.ortega@woodgrove.example,Global Administrator,4,INC-42319 app registration secret rotation,INC-42319
+2026-11-22 11:40:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-48162 mailbox permissions for the finance team,INC-48162
+2026-11-22 11:58:00,j.whitfield_northbridge-consulting.example#EXT#,Application Administrator,1,INC-43760 mailbox permissions for the finance team,INC-43760
+2026-11-22 18:59:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-46165 add licences for the Lisbon office,INC-46165
+2026-11-23 07:37:00,auditor.ext@woodgrove.example,Global Reader,4,INC-42501 Intune policy change approved in CAB,INC-42501
+2026-11-23 16:42:00,elena.torres@woodgrove.example,User Administrator,1,INC-47838 Teams room account setup,INC-47838
+2026-11-23 19:01:00,carmen.vazquez@woodgrove.example,Helpdesk Administrator,1,INC-46012 reset MFA for a new starter,INC-46012
+2026-11-24 13:31:00,beatriz.molina@woodgrove.example,SharePoint Administrator,2,INC-48247 add licences for the Lisbon office,INC-48247
+2026-11-24 18:07:00,elena.torres@woodgrove.example,Helpdesk Administrator,8,INC-43391 reset MFA for a new starter,INC-43391
+2026-11-24 18:35:00,pedro.santos@woodgrove.example,Global Administrator,2,INC-47429 Intune policy change approved in CAB,INC-47429
+2026-11-24 19:50:00,javier.ortega@woodgrove.example,Global Administrator,4,INC-48018 transport rule change for the compliance team,INC-48018
+2026-11-25 08:34:00,ines.suarez@woodgrove.example,Intune Administrator,2,INC-48772 Teams room account setup,INC-48772
+2026-11-25 11:36:00,ivan.medina@woodgrove.example,Security Administrator,4,INC-44809 reset MFA for a new starter,INC-44809
+2026-11-26 07:44:00,elena.prieto@woodgrove.example,Conditional Access Administrator,4,INC-43298 mailbox permissions for the finance team,INC-43298
+2026-11-26 11:06:00,clara.ortiz@woodgrove.example,Intune Administrator,4,INC-46898 investigate a Defender alert on a laptop,INC-46898
+2026-11-26 12:14:00,risk.team@woodgrove.example,Global Reader,4,INC-46293 reset MFA for a new starter,INC-46293
+2026-11-26 13:28:00,marta.sanchez@woodgrove.example,Helpdesk Administrator,4,INC-47588 reset MFA for a new starter,INC-47588
+2026-11-26 16:50:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-42530 quarterly access review follow-up,INC-42530
+2026-11-27 10:06:00,sara.lozano@woodgrove.example,Security Administrator,2,INC-44869 Intune policy change approved in CAB,INC-44869
+2026-11-28 08:10:00,sara.lozano@woodgrove.example,Global Reader,2,INC-42910 reset MFA for a new starter,INC-42910
+2026-11-29 07:14:00,elena.prieto@woodgrove.example,Conditional Access Administrator,4,INC-44450 add licences for the Lisbon office,INC-44450
+2026-11-29 09:19:00,ana.ruiz@woodgrove.example,Exchange Administrator,2,INC-49543 mailbox permissions for the finance team,INC-49543
+2026-11-29 14:35:00,noelia.sanz@woodgrove.example,Teams Administrator,4,INC-48410 quarterly access review follow-up,INC-48410
+2026-11-29 18:45:00,marta.sanchez@woodgrove.example,User Administrator,8,INC-44872 Teams room account setup,INC-44872
+2026-11-30 08:20:00,ana.ruiz@woodgrove.example,Exchange Administrator,8,INC-48269 quarterly access review follow-up,INC-48269
+2026-11-30 09:02:00,marcos.ibanez@woodgrove.example,Security Administrator,2,INC-44450 investigate a Defender alert on a laptop,INC-44450
+2026-11-30 09:29:00,noelia.sanz@woodgrove.example,Teams Administrator,4,INC-49558 add licences for the Lisbon office,INC-49558
+2026-11-30 10:44:00,javier.ortega@woodgrove.example,Global Administrator,8,INC-49246 unlock and reset password for a trader,INC-49246
+2026-11-30 10:57:00,alvaro.navarro@woodgrove.example,User Administrator,1,x,
+2026-11-30 12:47:00,victor.garrido@woodgrove.example,Teams Administrator,4,INC-42620 update Conditional Access exclusion for the audit,INC-42620
+2026-11-30 14:20:00,adrian.serrano@woodgrove.example,Intune Administrator,2,.,
+2026-11-30 14:54:00,pedro.santos@woodgrove.example,Global Administrator,4,INC-46560 mailbox permissions for the finance team,INC-46560
+2026-11-30 15:16:00,marcos.ibanez@woodgrove.example,Security Administrator,24,INC-44768 add licences for the Lisbon office,INC-44768
+2026-12-01 09:51:00,marcos.ibanez@woodgrove.example,Global Reader,4,INC-45572 Teams room account setup,INC-45572
+2026-12-01 18:14:00,ana.ruiz@woodgrove.example,Exchange Administrator,4,INC-46986 Teams room account setup,INC-46986
+2026-12-01 18:39:00,carlos.navarro@woodgrove.example,Billing Administrator,2,INC-48256 unlock and reset password for a trader,INC-48256

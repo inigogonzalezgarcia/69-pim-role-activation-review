@@ -1,0 +1,35 @@
+{
+  "organisation": "Woodgrove Financial Services",
+  "review": "2026-12-02 09:00:00",
+  "days": 90,
+  "critical_roles": [
+    "Global Administrator",
+    "Privileged Role Administrator",
+    "Privileged Authentication Administrator",
+    "Security Administrator",
+    "Conditional Access Administrator",
+    "Exchange Administrator"
+  ],
+  "break_glass": [
+    "bg-admin-01@woodgrove.example",
+    "bg-admin-02@woodgrove.example"
+  ],
+  "break_glass_tests": [
+    "2026-09-03",
+    "2026-06-10"
+  ],
+  "test_days": 90,
+  "max_global_admins": 4,
+  "max_hours": 8,
+  "min_justification": 15,
+  "frequent": 30,
+  "stale_days": 90,
+  "score_amber": 90,
+  "score_red": 75,
+  "previous_score": 58.3,
+  "owners": {
+    "identity": "Elena Prieto (Identity team)",
+    "security": "Marcos Ibáñez (Security)",
+    "managers": "Role owners (IT managers)"
+  }
+}

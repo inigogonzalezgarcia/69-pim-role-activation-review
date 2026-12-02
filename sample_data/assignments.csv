@@ -1,0 +1,81 @@
+Principal,PrincipalType,Role,Assignment,Start,End,Scope
+bg-admin-01@woodgrove.example,User,Global Administrator,Active,2024-02-12 10:00:00,,/
+bg-admin-02@woodgrove.example,User,Global Administrator,Active,2024-02-12 10:00:00,,/
+carlos.navarro@woodgrove.example,User,Global Administrator,Active,2026-06-27 09:00:00,,/
+mario.rios@woodgrove.example,User,Global Administrator,Active,2026-04-28 09:00:00,,/
+adm-legacy@woodgrove.example,User,Global Administrator,Active,2026-02-15 09:00:00,,/
+javier.ortega@woodgrove.example,User,Global Administrator,Eligible,2026-05-28 09:00:00,2027-07-26 09:00:00,/
+laura.vega@woodgrove.example,User,Global Administrator,Eligible,2025-03-22 09:00:00,2027-09-28 09:00:00,/
+pedro.santos@woodgrove.example,User,Global Administrator,Eligible,2025-03-11 09:00:00,2027-09-17 09:00:00,/
+rosa.castillo@woodgrove.example,User,Global Administrator,Eligible,2025-07-11 09:00:00,2027-08-16 09:00:00,/
+javier.ortega@woodgrove.example,User,Privileged Role Administrator,Eligible,2025-03-26 09:00:00,2027-06-02 09:00:00,/
+elena.prieto@woodgrove.example,User,Privileged Role Administrator,Eligible,2026-02-25 09:00:00,2027-03-19 09:00:00,/
+marcos.ibanez@woodgrove.example,User,Security Administrator,Eligible,2026-07-24 09:00:00,2027-10-26 09:00:00,/
+sara.lozano@woodgrove.example,User,Security Administrator,Eligible,2026-02-26 09:00:00,2027-08-12 09:00:00,/
+diego.cano@woodgrove.example,User,Security Administrator,Eligible,2026-02-23 09:00:00,2027-06-10 09:00:00,/
+ivan.medina@woodgrove.example,User,Security Administrator,Eligible,2025-06-10 09:00:00,2027-08-26 09:00:00,/
+alba.gil@woodgrove.example,User,Security Administrator,Eligible,2026-05-17 09:00:00,2027-08-27 09:00:00,/
+ana.ruiz@woodgrove.example,User,Exchange Administrator,Eligible,2026-06-06 09:00:00,2027-04-06 09:00:00,/
+luis.marin@woodgrove.example,User,Exchange Administrator,Eligible,2026-08-02 09:00:00,2027-08-19 09:00:00,/
+noelia.sanz@woodgrove.example,User,Exchange Administrator,Eligible,2026-04-11 09:00:00,2027-02-13 09:00:00,/
+tomas.vega@woodgrove.example,User,Exchange Administrator,Eligible,2025-06-12 09:00:00,2027-07-18 09:00:00,/
+ruben.rubio@woodgrove.example,User,Exchange Administrator,Eligible,2025-08-29 09:00:00,2027-08-14 09:00:00,/
+irene.cortes@woodgrove.example,User,Exchange Administrator,Eligible,2025-02-10 09:00:00,2027-06-13 09:00:00,/
+oscar.blanco@woodgrove.example,User,Exchange Administrator,Active,2025-10-20 09:00:00,,/
+paula.romero@woodgrove.example,User,Exchange Administrator,Active,2025-11-11 09:00:00,,/
+beatriz.molina@woodgrove.example,User,SharePoint Administrator,Eligible,2025-01-11 09:00:00,2027-05-08 09:00:00,/
+hugo.iglesias@woodgrove.example,User,SharePoint Administrator,Eligible,2025-02-01 09:00:00,2027-10-13 09:00:00,/
+victor.garrido@woodgrove.example,User,SharePoint Administrator,Eligible,2025-03-27 09:00:00,2027-05-23 09:00:00,/
+adrian.serrano@woodgrove.example,User,Intune Administrator,Eligible,2025-09-02 09:00:00,2027-09-11 09:00:00,/
+clara.ortiz@woodgrove.example,User,Intune Administrator,Eligible,2025-07-30 09:00:00,2027-07-20 09:00:00,/
+miguel.castro@woodgrove.example,User,Intune Administrator,Eligible,2025-02-12 09:00:00,2027-06-07 09:00:00,/
+ines.suarez@woodgrove.example,User,Intune Administrator,Eligible,2025-07-06 09:00:00,2027-07-25 09:00:00,/
+jorge.ramos@woodgrove.example,User,Intune Administrator,Eligible,2026-04-30 09:00:00,2027-03-02 09:00:00,/
+teresa.mendez@woodgrove.example,User,Intune Administrator,Eligible,2025-05-17 09:00:00,2027-10-17 09:00:00,/
+nuria.prieto@woodgrove.example,User,Intune Administrator,Eligible,2026-06-07 09:00:00,2027-10-06 09:00:00,/
+raul.dominguez@woodgrove.example,User,Intune Administrator,Eligible,2026-04-24 09:00:00,2027-11-09 09:00:00,/
+sergio.lopez@woodgrove.example,User,Intune Administrator,Active,2025-06-20 09:00:00,,/
+lucia.martin@woodgrove.example,User,Intune Administrator,Active,2025-01-21 09:00:00,,/
+pablo.garcia@woodgrove.example,User,Intune Administrator,Active,2025-09-07 09:00:00,,/
+ana.ruiz@woodgrove.example,User,User Administrator,Eligible,2025-12-22 09:00:00,2027-09-21 09:00:00,/
+marta.sanchez@woodgrove.example,User,User Administrator,Eligible,2025-05-15 09:00:00,2027-08-15 09:00:00,/
+elena.torres@woodgrove.example,User,User Administrator,Eligible,2025-03-06 09:00:00,2027-06-10 09:00:00,/
+carmen.vazquez@woodgrove.example,User,User Administrator,Eligible,2025-04-07 09:00:00,2027-07-16 09:00:00,/
+alvaro.navarro@woodgrove.example,User,User Administrator,Eligible,2025-09-23 09:00:00,2027-05-18 09:00:00,/
+rosa.lopez@woodgrove.example,User,User Administrator,Eligible,2025-10-30 09:00:00,2027-08-11 09:00:00,/
+ana.ruiz@woodgrove.example,User,Helpdesk Administrator,Eligible,2026-01-23 09:00:00,2027-05-31 09:00:00,/
+marta.sanchez@woodgrove.example,User,Helpdesk Administrator,Eligible,2025-07-18 09:00:00,2027-08-14 09:00:00,/
+elena.torres@woodgrove.example,User,Helpdesk Administrator,Eligible,2025-03-27 09:00:00,2027-11-25 09:00:00,/
+carmen.vazquez@woodgrove.example,User,Helpdesk Administrator,Eligible,2025-06-02 09:00:00,2027-08-09 09:00:00,/
+alvaro.navarro@woodgrove.example,User,Helpdesk Administrator,Eligible,2025-10-02 09:00:00,2027-08-28 09:00:00,/
+rosa.lopez@woodgrove.example,User,Helpdesk Administrator,Eligible,2025-09-11 09:00:00,2027-08-09 09:00:00,/
+victor.ramos@woodgrove.example,User,Helpdesk Administrator,Eligible,2025-03-26 09:00:00,2027-03-14 09:00:00,/
+ines.gil@woodgrove.example,User,Helpdesk Administrator,Eligible,2025-08-22 09:00:00,2027-02-04 09:00:00,/
+david.leiva@woodgrove.example,User,Helpdesk Administrator,Eligible,2025-02-12 09:00:00,2027-09-10 09:00:00,/
+sonia.moreno@woodgrove.example,User,Helpdesk Administrator,Eligible,2025-07-25 09:00:00,2027-04-22 09:00:00,/
+ines.blanco@woodgrove.example,User,Helpdesk Administrator,Active,2025-08-12 09:00:00,,/
+pablo.mendez@woodgrove.example,User,Helpdesk Administrator,Active,2025-10-29 09:00:00,,/
+sara.vega@woodgrove.example,User,Helpdesk Administrator,Active,2025-08-29 09:00:00,,/
+hugo.rubio@woodgrove.example,User,Helpdesk Administrator,Active,2025-03-25 09:00:00,,/
+marcos.ibanez@woodgrove.example,User,Conditional Access Administrator,Eligible,2025-10-09 09:00:00,2027-02-21 09:00:00,/
+elena.prieto@woodgrove.example,User,Conditional Access Administrator,Eligible,2025-06-13 09:00:00,2027-11-07 09:00:00,/
+victor.garrido@woodgrove.example,User,Teams Administrator,Eligible,2026-03-31 09:00:00,2027-10-11 09:00:00,/
+noelia.sanz@woodgrove.example,User,Teams Administrator,Eligible,2025-06-03 09:00:00,2027-07-08 09:00:00,/
+adrian.serrano@woodgrove.example,User,Teams Administrator,Eligible,2025-08-25 09:00:00,2027-11-01 09:00:00,/
+tomas.vega@woodgrove.example,User,Teams Administrator,Eligible,2026-03-11 09:00:00,2027-04-30 09:00:00,/
+elena.prieto@woodgrove.example,User,Application Administrator,Eligible,2026-05-10 09:00:00,2027-03-29 09:00:00,/
+diego.cano@woodgrove.example,User,Application Administrator,Eligible,2025-05-10 09:00:00,2027-03-17 09:00:00,/
+j.whitfield_northbridge-consulting.example#EXT#,User,Application Administrator,Eligible,2025-11-16 09:00:00,2027-05-25 09:00:00,/
+ana.ruiz@woodgrove.example,User,Authentication Administrator,Eligible,2026-03-12 09:00:00,2027-11-27 09:00:00,/
+marta.sanchez@woodgrove.example,User,Authentication Administrator,Eligible,2025-05-22 09:00:00,2027-10-08 09:00:00,/
+victor.ramos@woodgrove.example,User,Authentication Administrator,Eligible,2025-12-03 09:00:00,2027-08-09 09:00:00,/
+ines.gil@woodgrove.example,User,Authentication Administrator,Eligible,2025-04-01 09:00:00,2027-10-27 09:00:00,/
+carlos.navarro@woodgrove.example,User,Billing Administrator,Eligible,2025-03-17 09:00:00,2027-03-30 09:00:00,/
+laura.gomez@woodgrove.example,User,Billing Administrator,Eligible,2026-05-02 09:00:00,2027-04-29 09:00:00,/
+auditor.ext@woodgrove.example,User,Global Reader,Eligible,2025-06-04 09:00:00,2027-04-14 09:00:00,/
+risk.team@woodgrove.example,User,Global Reader,Eligible,2026-03-05 09:00:00,2027-08-16 09:00:00,/
+carlos.navarro@woodgrove.example,User,Global Reader,Eligible,2026-01-28 09:00:00,2027-07-07 09:00:00,/
+marcos.ibanez@woodgrove.example,User,Global Reader,Eligible,2026-05-18 09:00:00,2027-09-01 09:00:00,/
+sara.lozano@woodgrove.example,User,Global Reader,Eligible,2025-04-30 09:00:00,2027-02-25 09:00:00,/
+svc-backup-connector,ServicePrincipal,Global Administrator,Active,2023-11-06 12:00:00,,/
+svc-hr-sync,ServicePrincipal,User Administrator,Active,2024-05-20 12:00:00,,/
